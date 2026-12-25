@@ -18,16 +18,15 @@ _ Canva: create slides, poster and infographics
 ## Contact
 
 - **Professional Profile: Ratha.tep@student.cadt.edu.kh
-## Weekly Study Plan — Digital Literacy & AI Portfolio
+# Weekly Study Plan
 
-| Day | Focus | Deliverable | Target Time |
-| :--- | :--- | :--- | :--- |
-| **Monday** | Repo Setup & Framing | Update `README.md` metadata, *About Me*, and links; list this week's task. | 30–45 min |
-| **Tuesday** | Source & Fact Audit | Verify claims, statistics, quotes, and URLs against primary or approved sources. | 45–60 min |
-| **Wednesday** | Before / After Artifact | Save raw AI output alongside your edited, cited version and a short change log. | 45–60 min |
-| **Thursday** | Bias & Edge-Case Check | Test alternative prompt framing; record limitations, blind spots, or privacy checks. | 30–45 min |
-| **Friday** | Review & Commit | Proofread Markdown, verify relative links, and push a descriptive Git commit. | 30 min |
-
+- **Monday:** Check class tasks and review notes (15–30 min)
+- **Tuesday:** Use AI to brainstorm or draft, and save sources in Zotero
+- **Wednesday:** Fact-check AI answers against real sources (don't trust it blindly)
+- **Thursday:** Make slides, posters, or visuals in Canva and edit the text
+- **Friday:** Do a quick final check and push updates to GitHub
+- **Saturday–Sunday:** Rest, or use a little buffer time if something is due soon
+  
 # ផលប័ត្រអក្ខរកម្មឌីជីថល និង AI
 
 ## អំពីខ្ញុំ

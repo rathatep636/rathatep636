@@ -1,16 +1,15 @@
-# GOOD DAY MATES  
-## 
-<!--
-**rathatep636/rathatep636** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# My Digital literacy & AI Portfolio   
+## About Me 
+My name is Ratha.I study at Cambodia Academy of Digital Technology as a first year student.
+## What I Learn
+_ How to verify output 
+_ AI Tools for Productivity 
+_ AI ethics & Governance 
+_ AI Tools for research & learning 
+## Tools I used
+_ Zetero: saved and cited sources
+_ CHATGPT: explain,draftand brainstrom.
+_ NotebookLM: research and find sources
+_ Canva: create slides, poster and infographics 
+## Contact
+Ratha.tep@student.cadt.edu.kh

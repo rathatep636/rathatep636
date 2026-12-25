@@ -1,5 +1,5 @@
-## Hi there 👋
-
+# GOOD DAY MATES  
+## 
 <!--
 **rathatep636/rathatep636** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

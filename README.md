@@ -18,15 +18,18 @@ _ Canva: create slides, poster and infographics
 ## Contact
 
 - **Professional Profile: Ratha.tep@student.cadt.edu.kh
+  
 # Weekly Study Plan
 
-- **Monday:** Check class tasks and review notes (15–30 min)
-- **Tuesday:** Use AI to brainstorm or draft, and save sources in Zotero
-- **Wednesday:** Fact-check AI answers against real sources (don't trust it blindly)
-- **Thursday:** Make slides, posters, or visuals in Canva and edit the text
-- **Friday:** Do a quick final check and push updates to GitHub
-- **Saturday–Sunday:** Rest, or use a little buffer time if something is due soon
-  
+| Day | What I Do | Time |
+| :--- | :--- | :--- |
+| **Monday** | Check class tasks and review notes | 15–30 min |
+| **Tuesday** | Brainstorm or draft with AI; save sources in Zotero | 30–45 min |
+| **Wednesday** | Fact-check AI answers against real sources | 30–45 min |
+| **Thursday** | Make slides, posters, or graphics in Canva and edit text | 30–45 min |
+| **Friday** | Quick proofread and push updates to GitHub | 15–30 min |
+| **Saturday–Sunday** | Rest, or finish anything urgent | Optional |
+
 # ផលប័ត្រអក្ខរកម្មឌីជីថល និង AI
 
 ## អំពីខ្ញុំ
